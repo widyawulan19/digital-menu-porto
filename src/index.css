@@ -11,3 +11,75 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+
+/* =======================
+ROOT DESIGN SYSTEM
+======================= */
+
+:root {
+
+  --color-accent: #C9641D;
+  --color-accent-secondary: #fae5d6;
+  --color-bg-hero: #FDF3EB;
+  --color-bg: #FFFFFF;
+  --color-bg-secondary: #FDF6F2;
+  --color-bg-dark: #171A1F;
+
+  /* Text */
+  --color-text-base: #FFFFFF;
+  --color-text-primary: #2B2B2B;
+  --color-text-secondary: #6F6F6F;
+
+  /* Divider / Border */
+  --color-border: #CFC8BD;
+
+  /* Shadow  */
+  --basic-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  --medium-shadow: 4px 4px 8px rgba(0, 0, 0, 0.197);
+  --accent-shadow: 2px 4px 8px #c9651d84;
+
+
+
+  /* Font Family */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Open Sans', sans-serif;
+
+  /* 🔤 TYPOGRAPHY */
+  --text-xl: 1.5rem;
+  /* Page title */
+  --text-lg: 1.25rem;
+  /* Category */
+  --text-md: 1.1rem;
+  /* Menu name */
+  --text-base: 0.95rem;
+  /* Description */
+  --text-sm: 0.85rem;
+  /* Meta */
+
+  /* 📐 SPACING (8pt system) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* 🧱 RADIUS */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+
+}
+
+/* =========================
+   🔧 RESET & BASE
+========================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}

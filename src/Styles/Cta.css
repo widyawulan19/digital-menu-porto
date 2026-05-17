@@ -1,0 +1,90 @@
+.cta-container {
+    width: 100%;
+    height: 100%;
+    padding: 100px 50px;
+
+
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-bg);
+}
+
+.cta-content {
+    width: 90%;
+    height: 60vh;
+    border: 1px solid var(--color-accent);
+    border-radius: 16px;
+    padding: 50px 20px;
+
+    gap: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    box-shadow: var(--medium-shadow);
+    background-image: linear-gradient(to right, #b95712, #c15e19, #ca6520, #d26d27, #db742d, #db742d, #db742d, #db742d, #d26d27, #ca6520, #c15e19, #b95712);
+}
+
+.cta-content h3 {
+    font-size: 50px;
+    font-weight: 800;
+    /* font-family: 'Poppins', sans-serif; */
+    /* border: 1px solid red; */
+    width: 60%;
+    color: var(--color-bg);
+}
+
+.cta-content p {
+    width: 60%;
+    color: var(--color-bg);
+
+    padding: 0;
+    font-size: 15px;
+    font-weight: 500;
+    /* font-family: 'Poppins', sans-serif; */
+    word-spacing: 2px;
+    line-height: 2;
+}
+
+
+/* =======================
+BUTTON
+======================= */
+
+.cta-btn {
+    margin-top: 20px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cta-btn button {
+    border: 1px solid #fff;
+    border-radius: 16px;
+    background-color: var(--color-bg);
+
+    color: var(--color-text-primary);
+    font-size: 18px;
+    font-weight: bold;
+
+    padding: 10px 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    cursor: pointer;
+}
+
+.cta-btn button:hover,
+.cta-btn button :active {
+    background-color: var(--color-accent);
+    color: var(--color-bg);
+    border: 1px solid var(--color-accent);
+    box-shadow: var(--medium-shadow);
+}

@@ -1,0 +1,161 @@
+.footer-container {
+    width: 100%;
+    height: 50vh;
+    gap: 20px;
+
+    /* border: 1px solid blue; */
+
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #f3f0f0;
+}
+
+/* =======================
+FOOTER HEADER
+======================= */
+.footer-header {
+    padding: 20px;
+    width: 90%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.fh-left {
+    height: 30vh;
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    /* border: 1px solid red; */
+}
+
+.fh-left img {
+    width: 100px;
+    height: 100px;
+}
+
+.fh-left p {
+    font-size: 13px;
+    /* font-weight: 600; */
+    text-align: justify;
+    padding: 0px 10px;
+    line-height: 1.5;
+    color: var(--color-text-secondary);
+}
+
+/* =======================
+Footer center
+======================= */
+.fl-center {
+    gap: 40px;
+    width: 100%;
+    padding: 0px 20px;
+    /* border: 1px solid green; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.fl-card {
+    /* border: 1px solid blue; */
+}
+
+.fl-card h4 {
+    width: 100px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.fl-card ul {
+    /* border: 1px solid red; */
+    text-align: left;
+    list-style-type: none;
+    margin-bottom: 10px;
+    color: var(--color-text-secondary);
+    font-size: 13px;
+}
+
+/* =======================
+Footer right
+======================= */
+.fl-right {
+    height: 25vh;
+    width: 60%;
+    padding-top: 10px;
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: center; */
+
+    /* border: 1px solid red; */
+}
+
+.fl-right h4 {
+    font-weight: bold;
+    font-size: 18px;
+    width: 70%;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.fl-right p {
+    color: var(--color-text-secondary);
+
+    font-size: 13px;
+    width: 80%;
+    text-align: left;
+    gap: 10px;
+    display: flex;
+    align-items: center;
+}
+
+
+
+/* =======================
+FOOTER BOTTOM
+======================= */
+.footer-bottom {
+    width: 90%;
+    padding: 20px;
+    border-top: 1px solid var(--color-border);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.footer-bottom .fb-left {
+    width: 100%;
+}
+
+.fb-left p {
+    width: 100%;
+    text-align: left;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--color-text-secondary);
+}
+
+.footer-bottom .fb-right {
+    width: 100%;
+    gap: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    font-size: 13px;
+    color: var(--color-text-secondary);
+}

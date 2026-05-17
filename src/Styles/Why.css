@@ -1,0 +1,147 @@
+.why-container {
+    width: 100%;
+    height: 100vh;
+
+    /* border: 1px solid red; */
+
+    gap: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #fefbf9;
+}
+
+/* =======================
+HEADER
+======================= */
+.why-header {
+    width: 80%;
+
+    /* border: 1px solid blue; */
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.why-header .why-text {
+    /* border: 1px solid green; */
+    width: 55%;
+}
+
+.why-text h1 {
+    width: 100%;
+    text-align: left;
+}
+
+.why-text p {
+    width: 100%;
+    text-align: left;
+    padding: 0;
+    margin-top: 10px;
+    color: var(--color-text-secondary);
+    /* letter-spacing: 1px; */
+    word-spacing: 3px;
+    line-height: 1.5;
+
+    font-weight: 450;
+    font-size: 14px;
+}
+
+/* =======================
+HEADER BTN
+======================= */
+.why-btn button {
+    padding: 10px 20px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+
+    gap: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--color-bg);
+    box-shadow: var(--basic-shadow);
+}
+
+.why-btn .why-icon {
+    font-size: 25px;
+    color: var(--color-accent);
+}
+
+.btn-text span {
+    font-weight: bold;
+    color: var(--color-text-primary);
+    margin-bottom: 10px;
+    font-size: 12px;
+}
+
+
+/* =======================
+WHY MAIN CONTENT
+======================= */
+.why-content {
+    width: 80%;
+    padding: 10px;
+    /* border: 1px solid blue; */
+
+    gap: 30px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    justify-content: center;
+}
+
+.why-card {
+    border: 1px solid var(--color-border);
+    border-radius: 16px;
+    padding: 30px;
+
+    width: 100%;
+    height: 130px;
+
+    display: flex;
+    /* align-items: center; */
+    justify-content: center;
+    gap: 10px;
+    background-color: var(--color-bg);
+}
+
+.why-card:hover {
+    border: 1px solid var(--color-accent);
+    /* box-shadow: var(--accent-shadow); */
+}
+
+.why-card .why-icon {
+    color: var(--color-accent);
+    font-size: 22px;
+}
+
+.why-desc {
+    /* border: 1px solid blue; */
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.why-desc span,
+.why-desc p {
+    width: 100%;
+    text-align: left;
+}
+
+.why-desc span {
+    font-weight: bold;
+    color: var(--color-text-primary);
+    word-spacing: 2;
+}
+
+.why-desc p {
+    color: var(--color-text-secondary);
+    font-size: 12px;
+    font-weight: 450;
+}

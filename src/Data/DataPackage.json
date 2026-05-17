@@ -1,0 +1,145 @@
+[
+    {
+        "id": 1,
+        "title": "Basic Package",
+        "desc": "Perfect for small cafes wanting to digitize their existing menu quickly",
+        "price": "Rp. 245.000",
+        "badge": null,
+        "items": [
+            {
+                "id": 1,
+                "subTitle": "2 digital menu pages"
+            },
+            {
+                "id": 2,
+                "subTitle": "Fully mobile responsive design"
+            },
+            {
+                "id": 3,
+                "subTitle": "Up to 15 menu items included"
+            },
+            {
+                "id": 4,
+                "subTitle": "Ready-to-use online link"
+            },
+            {
+                "id": 5,
+                "subTitle": "QR code access"
+            },
+            {
+                "id": 6,
+                "subTitle": "Fast delivery within 3 days"
+            },
+            {
+                "id": 7,
+                "subTitle": "Hosting Included"
+            },
+            {
+                "id": 8,
+                "subTitle": "1x revision included"
+            },
+            {
+                "id": 8,
+                "subTitle": "Free 1x minor update after project completion"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "title": "Standard Package",
+        "desc": "The most popular choice for growing businesses needing a full digital presence",
+        "price": "Rp. 499.000",
+        "badge": "Most Popular",
+        "items": [
+            {
+                "id": 1,
+                "subTitle": "2-3 digital menu pages"
+            },
+            {
+                "id": 2,
+                "subTitle": "Fully mobile responsive design"
+            },
+            {
+                "id": 3,
+                "subTitle": "Included menu search feature"
+            },
+            {
+                "id": 4,
+                "subTitle": "Included menu category"
+            },
+            {
+                "id": 5,
+                "subTitle": "QR code access"
+            },
+            {
+                "id": 6,
+                "subTitle": "Fast delivery within 5 days"
+            },
+            {
+                "id": 7,
+                "subTitle": "Integrated maps & operating hours"
+            },
+            {
+                "id": 8,
+                "subTitle": "Hosting Included"
+            },
+            {
+                "id": 9,
+                "subTitle": "2x revisions included"
+            },
+            {
+                "id": 10,
+                "subTitle": "Free 1x minor update after project completion "
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "title": "Premium Package",
+        "desc": "White-glove service for high-end restaurants and culinary brands",
+        "price": "Rp. 1.299.000",
+        "badge": null,
+        "items": [
+            {
+                "id": 1,
+                "subTitle": "multiples digital menu pages"
+            },
+            {
+                "id": 2,
+                "subTitle": "Direct WhatsApp order button integration"
+            },
+            {
+                "id": 3,
+                "subTitle": "Custom UI base on your brand identiry"
+            },
+            {
+                "id": 4,
+                "subTitle": "Included menu category"
+            },
+            {
+                "id": 5,
+                "subTitle": "Promo / banner section display (optional)"
+            },
+            {
+                "id": 6,
+                "subTitle": "Fast delivery within 7 days"
+            },
+            {
+                "id": 7,
+                "subTitle": "Integrated maps & operating hours"
+            },
+            {
+                "id": 8,
+                "subTitle": "Hosting Included"
+            },
+            {
+                "id": 9,
+                "subTitle": "3x revisions included"
+            },
+            {
+                "id": 10,
+                "subTitle": "Free 2x minor update after project completion "
+            }
+        ]
+    }
+]

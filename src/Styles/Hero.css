@@ -1,0 +1,266 @@
+/* =======================
+NAVBAR
+======================= */
+.navbar-container {
+    /* border-bottom: 1px solid var(--color-border); */
+    width: 100%;
+    height: 10%;
+    padding: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--color-bg);
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    border-bottom-left-radius: 16px;
+    border-bottom-right-radius: 16px;
+}
+
+.navbar-content {
+    width: 90%;
+    /* border: 1px solid red; */
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* =======================
+NAVBAR RIGHT / LEFT
+======================= */
+
+.navbar-content .nav-logo {
+    width: 100px;
+    height: 70px;
+}
+
+.nav-logo img {
+    width: 100%;
+    height: 100%;
+}
+
+
+
+/* =======================
+NAV CENTER
+======================= */
+.nav-center {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.nav-center a {
+    text-decoration: none;
+    color: var(--color-text-primary);
+    font-weight: 500;
+}
+
+.nav-center a:hover,
+.nav-center a:active {
+    text-decoration: underline;
+    color: var(--color-accent);
+}
+
+/* =======================
+NAV BUTTON
+======================= */
+
+.nav-right {
+    width: fit-content;
+}
+
+.nav-right button {
+    width: 150px;
+    padding: 10px 20px;
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+
+    background-color: var(--color-accent);
+    color: var(--color-bg);
+}
+
+.nav-right button:hover,
+.nav-right button:active {
+    box-shadow: var(--accent-shadow);
+}
+
+/* =======================
+HERO CONTAINER
+======================= */
+.hero-container {
+    width: 100%;
+    height: 100vh;
+
+    /* background-color: var(--color-bg-hero); */
+    background-image: linear-gradient(to right bottom, #fce1cc, #fce5d2, #fce8d7, #fdecdd, #fdefe3, #fdefe3, #fdefe3, #fdefe3, #fdecdd, #fce8d7, #fce5d2, #fce1cc);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-left {
+    /* border: 1px solid blue; */
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-left .hl-text {
+    /* border: 1px solid red; */
+    width: 90%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.hl-text h1 {
+    font-size: 55px;
+    width: 100%;
+    text-align: left;
+    font-weight: 800;
+}
+
+.hl-text span {
+    color: var(--color-accent);
+    font-weight: bold;
+    font-style: italic;
+}
+
+.hl-text p {
+    color: grey;
+    width: 100%;
+    text-align: left;
+    line-height: 1.5;
+    font-weight: 500;
+    word-spacing: 2;
+}
+
+/* =======================
+BUTTON
+======================= */
+.hl-btn {
+    margin-top: 20px;
+    width: 90%;
+    gap: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    /* border: 1px solid blue; */
+}
+
+.hl-btn .btn-primary {
+    border: 1px solid var(--color-accent);
+    border-radius: 16px;
+
+    background-color: var(--color-accent);
+    color: var(--color-text-base);
+    padding: 15px 20px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    gap: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+}
+
+.hl-btn .btn-primary:hover,
+.hl-btn .btn-primary:active {
+    box-shadow: var(--accent-shadow);
+}
+
+.hl-btn .btn-secondary {
+    border: 1px solid var(--color-border);
+    border-radius: 16px;
+
+    background-color: var(--color-bg);
+    color: var(--color-text-primary);
+    padding: 15px 20px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    gap: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+
+}
+
+.hl-btn .btn-secondary:hover,
+.hl-btn .btn-secondary:active {
+    box-shadow: var(--basic-shadow);
+}
+
+/* =======================
+HERO LEFT FOOTER
+======================= */
+.hl-footer {
+    width: 90%;
+    margin: 10px;
+    margin-top: 20px;
+    opacity: 0.7;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.hl-footer p {
+    color: var(--color-text-secondary);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.hl-footer span {
+    color: var(--color-text-primary);
+}
+
+/* =======================
+HERO RIGHT
+======================= */
+
+.hero-right {
+    /* border: 1px solid green; */
+    width: 100%;
+    height: 90%;
+}
+
+.hero-right .hr-image {
+    width: 100%;
+    height: 100%;
+    /* border: 1px solid red; */
+}
+
+.hr-image img {
+    width: 100%;
+    height: 100%;
+}
