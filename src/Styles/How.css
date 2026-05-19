@@ -10,6 +10,7 @@
     align-items: center;
     justify-content: center;
     background-color: var(--color-bg);
+    /* border: 1px solid blue; */
 }
 
 /* =======================
@@ -193,6 +194,12 @@ HOW BANNER
     color: var(--color-accent);
 }
 
+.banner-btn a {
+    text-decoration: none;
+
+    -webkit-tap-highlight-color: transparent;
+}
+
 .banner-btn button {
     background-color: var(--color-text-primary);
     color: var(--color-bg);
@@ -204,6 +211,8 @@ HOW BANNER
     font-size: 15px;
     font-weight: bold;
     cursor: pointer;
+
+    -webkit-tap-highlight-color: transparent;
 }
 
 .banner-btn button:hover,
@@ -355,7 +364,7 @@ MEDIA QUERY
 
     /* how banner  */
     .how-banner {
-        padding: 20px 10px;
+        padding: 20px 5px;
         border: 1px solid var(--color-accent-secondary);
         box-shadow: var(--accent-basic-shadow);
     }

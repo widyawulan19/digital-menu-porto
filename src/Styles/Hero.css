@@ -19,6 +19,7 @@ NAVBAR
 
     border-bottom-left-radius: 16px;
     border-bottom-right-radius: 16px;
+    /* border: 1px solid blue; */
 }
 
 .navbar-content {
@@ -51,6 +52,8 @@ NAVBAR RIGHT / LEFT
 
 .nav-logo a {
     text-decoration: none;
+
+    -webkit-tap-highlight-color: transparent;
 }
 
 .nav-logo h4 {
@@ -111,6 +114,7 @@ NAV BUTTON
 
     background-color: var(--color-accent);
     color: var(--color-bg);
+    -webkit-tap-highlight-color: transparent;
 }
 
 .nav-right button:hover,
@@ -121,21 +125,6 @@ NAV BUTTON
 /* =======================
 HERO CONTAINER
 ======================= */
-/* .hero-container {
-    width: 100%;
-    height: 100vh;
-
-    background-image: linear-gradient(to right bottom, #fce1cc, #fce5d2, #fce8d7, #fdecdd, #fdefe3, #fdefe3, #fdefe3, #fdefe3, #fdecdd, #fce8d7, #fce5d2, #fce1cc);
-
-    background-image: radial-gradient(rgba(0, 0, 0, 0.05) 1px,
-            transparent 1px);
-
-    background-size: 20px 20px;
-
-    align-items: center;
-    justify-content: center;
-} */
-
 .hero-container {
     width: 100%;
     min-height: 100vh;
@@ -225,6 +214,9 @@ BUTTON
 
 .hl-btn a {
     text-decoration: none;
+    width: 100%;
+
+    -webkit-tap-highlight-color: transparent;
 }
 
 .hl-btn .btn-primary {
@@ -244,6 +236,8 @@ BUTTON
     justify-content: center;
 
     cursor: pointer;
+
+    -webkit-tap-highlight-color: transparent;
 }
 
 .hl-btn .btn-primary:hover,
@@ -268,6 +262,8 @@ BUTTON
     justify-content: center;
 
     cursor: pointer;
+
+    -webkit-tap-highlight-color: transparent;
 
 }
 

@@ -36,11 +36,11 @@ const dataCatalog = [
         category:[
             {
                 id:1,
-                title:"Light Theme Menu"
+                title:"Premium Package"
             },
             {
                 id:2,
-                title:"Cafe Menu"
+                title:"Light Theme Menu"
             }
         ]
     },

@@ -5,7 +5,7 @@ import { FaWhatsapp } from "react-icons/fa6";
 function Cta() {
   return (
     <div className='cta-container'>
-        <div className="cta-content" data-aos="zoom-out-up">
+        <div className="cta-content" data-aos="zoom-out">
             <h3>
                 Ready to make your business menu look more modern?
             </h3>

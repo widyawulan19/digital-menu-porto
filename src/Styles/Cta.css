@@ -9,6 +9,7 @@
     align-items: center;
     justify-content: center;
     background-color: var(--color-bg);
+    /* border: 1px solid blue; */
 }
 
 .cta-content {
@@ -90,6 +91,8 @@ BUTTON
 
 .cta-btn a {
     text-decoration: none;
+
+    -webkit-tap-highlight-color: transparent;
 }
 
 .cta-btn button {
@@ -109,6 +112,8 @@ BUTTON
     gap: 15px;
 
     cursor: pointer;
+
+    -webkit-tap-highlight-color: transparent;
 }
 
 .cta-btn button:hover,
