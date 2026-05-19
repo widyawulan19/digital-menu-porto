@@ -49,6 +49,9 @@ NAVBAR RIGHT / LEFT
     height: 100%;
 }
 
+.nav-logo a {
+    text-decoration: none;
+}
 
 .nav-logo h4 {
     color: var(--color-accent);
@@ -87,6 +90,10 @@ NAV BUTTON
 
 .nav-right {
     width: fit-content;
+}
+
+.nav-right a {
+    text-decoration: none;
 }
 
 .nav-right button {
@@ -214,6 +221,10 @@ BUTTON
     align-items: center;
     justify-content: left;
     /* border: 1px solid blue; */
+}
+
+.hl-btn a {
+    text-decoration: none;
 }
 
 .hl-btn .btn-primary {

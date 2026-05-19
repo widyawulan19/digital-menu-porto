@@ -26,10 +26,15 @@ const dataFlow = [
     }
 ]
 
+
 function How() {
+    const textConsult = () =>{
+        " href={`https://wa.me/6285122969446?text=Hello%20Lumi,%20%0A%0AI%20want%20to%20order%20the%20`}"
+    }
+
   return (
     <div className='how-container'>
-            <div className="how-header">
+            <div className="how-header" data-aos='fade-down'>
                 <h1>How It Works</h1>
                 <p>
                     We've streamlined our workflow to get your digital menu live as quickly as possible without compromising of craftsmanship. 
@@ -38,7 +43,7 @@ function How() {
 
             <div className="how-content">
                 {dataFlow.map((data, index) =>(
-                    <div className="how-card" key={index}>
+                    <div className="how-card" key={index} data-aos='fade-right' data-aos-delay={index * 300}>
                         <div className="flow-content">
                             <div className="flow-number">
                                 {String(index + 1).padStart(2, "0")}
@@ -56,7 +61,7 @@ function How() {
                 ))}
             </div>
 
-            <div className="how-banner">
+            <div className="how-banner" data-aos='zoom-out'>
                 <div className="users-icon">
                     <FaUsers/>
                 </div>
@@ -65,9 +70,15 @@ function How() {
                     <p>Average project completion : <span className='span-banner'> 3 - 7 Business Days </span></p>
                 </div>
                 <div className="banner-btn">
-                    <button>
-                        Consult Now
-                    </button>
+                    <a
+                        href={`https://wa.me/6285122969446?text=Halo%20Lumi,%20%0A%0ASaya%20ingin%20konsultasi%20terlebih%20dahulu%20terkait%20digital%20menu%20untuk%20bisnis%20saya%20`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <button>
+                            Consult Now
+                        </button>
+                    </a>
                 </div>
             </div>
 

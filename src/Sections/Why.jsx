@@ -1,5 +1,6 @@
 import React from 'react'
 import '../Styles/Why.css'
+import AOS from 'aos'
 // icon 
 import { HiOutlineShieldCheck,HiOutlineDevicePhoneMobile } from "react-icons/hi2";
 import { LuQrCode, LuPalette, LuRefreshCw,LuPanelsTopLeft, LuLayers } from "react-icons/lu";
@@ -45,17 +46,17 @@ const dataDesc = [
 
 function Why() {
   return (
-    <div className='why-container' id='#why'>
+    <div className='why-container' id='why'>
 
         <div className="why-header">
-            <div className="why-text">
+            <div className="why-text" data-aos='zoom-out'>
                 <h1>Why Modern Businesses Need It</h1>
                 <p> 
                     Traditional menus are static and expensive to change. <br />
                     LuminousID gives you the flexibility to grown and adapt your business in real-time while impressing your tech-savvy guests.
                 </p>
             </div>
-            <div className="why-btn">
+            <div className="why-btn" data-aos='zoom-out'>
                 <button>
                     <HiOutlineShieldCheck className='why-icon'/>
                     <div className="btn-text">
@@ -67,8 +68,13 @@ function Why() {
         </div>
 
         <div className="why-content">
-            {dataDesc.map((item) =>(
-                <div className="why-card" key={item.id}>
+            {dataDesc.map((item, index) =>(
+                <div 
+                    className="why-card" 
+                    key={item.id}
+                    data-aos='fade-up'
+                    data-aos-delay={index * 300}
+                >
                     <div className="why-icon">
                         {item.icon}
                     </div>

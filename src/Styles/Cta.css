@@ -88,6 +88,10 @@ BUTTON
     justify-content: center;
 }
 
+.cta-btn a {
+    text-decoration: none;
+}
+
 .cta-btn button {
     border: 1px solid #fff;
     border-radius: 16px;

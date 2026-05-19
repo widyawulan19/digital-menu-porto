@@ -6,7 +6,7 @@ import { IoCheckmarkDone } from "react-icons/io5";
 
 function Pricing() {
   return (
-    <div className='pricing-container' id='#pricing'>
+    <div className='pricing-container' id='pricing'>
 
         <div className="pricing-header">
             <h1>Simple Pricing and Package for Every Business</h1>
@@ -46,7 +46,15 @@ function Pricing() {
                     </div>
 
                     <div className="pc-button">
-                        <button className={`button ${index === 1 ? "active-btn":""}`}>Choose {menu.title}</button>
+                        <a
+                            href={`https://wa.me/6285122969446?text=Hello%20Lumi,%20%0A%0AI%20want%20to%20order%20the%20${menu.title}`}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            <button className={`button ${index === 1 ? "active-btn":""}`}>
+                                Choose {menu.title}
+                            </button>
+                        </a>
                     </div>
                 </div>
             ))}

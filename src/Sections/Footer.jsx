@@ -65,14 +65,14 @@ function Footer() {
     <div className='footer-container'>
         
         <div className="footer-header">
-            <div className="fh-left">
+            <div className="fh-left" data-aos='fade-up'>
                 <img src={imgLogo} alt="Logo Pic" />
                 <p>
                     LuminousID creates modern digital menu websites designed to help businesses look more professional, accessible, and engaging through seamless mobile experiences and QR-based menus ☕✨.
                 </p>
             </div>
 
-            <div className="fl-center">
+            <div className="fl-center" data-aos='fade-up' data-aos-delay='200'>
                 {dataFooter.map((menu) =>(
                     <div className="fl-card" key={menu.id}>
                         <h4>{menu.category}</h4>
@@ -85,7 +85,7 @@ function Footer() {
                 ))}
 
             </div>
-            <div className="fl-right">
+            <div className="fl-right" data-aos='fade-up' data-aos-delay='200'>
                 <h4>Contact</h4>
                 <p className='p'><FaWhatsapp/> +62 851 2296 9446</p>
                 <p className='p'><MdOutlineAttachEmail/> luminous19.id@gmail.com</p>

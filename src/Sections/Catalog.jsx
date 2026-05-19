@@ -84,15 +84,15 @@ const dataCatalog = [
 
 function Catalog() {
   return (
-    <div className='catalog-container'>
+    <div className='catalog-container' id='catalog'>
         <div className="catalog-header">
-            <div className="catalog-text">
+            <div className="catalog-text" data-aos='zoom-out'>
                 <h1>Digital Menu Catalog</h1>
                 <p> 
                    Explore our digital menu collection to discover various cafe website styles and get inspiration for your own brand experience ☕✨ <br />  <span>Each preview showcases how a modern digital menu can look, feel, and interact across different culinary business concepts — from minimalist coffee shops to premium modern cafe experiences.</span>
                 </p>
             </div>
-            <div className="catalog-btn">
+            <div className="catalog-btn" data-aos='zoom-out'>
                 <button>
                     View All Projects
                 </button>
@@ -101,7 +101,7 @@ function Catalog() {
 
         <div className="catalog-main">
             {dataCatalog.map((menu, index) =>(
-                <div className="catalog-card" key={index}>
+                <div className="catalog-card" key={index} data-aos='fade-up' data-aos-delay={index * 300}>
                     <div className="cc-img">
                         <img src={menu.img} alt={menu.title} />
                     </div>
