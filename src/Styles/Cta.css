@@ -14,18 +14,44 @@
 .cta-content {
     width: 90%;
     height: 60vh;
-    border: 1px solid var(--color-accent);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
     border-radius: 16px;
     padding: 50px 20px;
 
     gap: 15px;
+
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
 
+    position: relative;
+    overflow: hidden;
+
     box-shadow: var(--medium-shadow);
-    background-image: linear-gradient(to right, #b95712, #c15e19, #ca6520, #d26d27, #db742d, #db742d, #db742d, #db742d, #d26d27, #ca6520, #c15e19, #b95712);
+
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+        linear-gradient(to right,
+            #b95712,
+            #c15e19,
+            #ca6520,
+            #d26d27,
+            #db742d,
+            #db742d,
+            #db742d,
+            #db742d,
+            #d26d27,
+            #ca6520,
+            #c15e19,
+            #b95712);
+
+    background-size:
+        40px 40px,
+        40px 40px,
+        cover;
 }
 
 .cta-content h3 {
@@ -87,4 +113,60 @@ BUTTON
     color: var(--color-bg);
     border: 1px solid var(--color-accent);
     box-shadow: var(--medium-shadow);
+}
+
+/* =======================
+MEDIA QUERY
+======================= */
+
+@media screen and (max-width: 992px) {}
+
+@media screen and (max-width: 768px) {
+    .cta-container {
+        /* border: 1px solid red; */
+        padding: 50px 20px;
+    }
+
+    .cta-content {
+        width: 100%;
+        height: 100%;
+
+        padding: 50px 30px;
+    }
+
+    .cta-content h3 {
+        width: 90%;
+        font-size: 35px;
+    }
+
+    .cta-content p {
+        width: 90%;
+        line-height: 1;
+    }
+
+    .cta-btn button {
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .cta-content {
+        padding: 25px 15px;
+    }
+
+    .cta-content h3 {
+        font-size: 28px;
+        width: 100%;
+    }
+
+    .cta-content p {
+        width: 100%;
+        line-height: 1;
+        font-size: 12px;
+    }
+
+    .cta-btn button {
+        gap: 5px;
+        padding: 10px 18px;
+    }
 }

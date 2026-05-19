@@ -87,8 +87,8 @@ function Footer() {
             </div>
             <div className="fl-right">
                 <h4>Contact</h4>
-                <p><FaWhatsapp/> +62 851 2296 9446</p>
-                <p><MdOutlineAttachEmail/> luminous19.id@gmail.com</p>
+                <p className='p'><FaWhatsapp/> +62 851 2296 9446</p>
+                <p className='p'><MdOutlineAttachEmail/> luminous19.id@gmail.com</p>
             </div>
         </div>
         

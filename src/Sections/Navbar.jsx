@@ -8,7 +8,8 @@ function Navbar() {
     <div className='navbar-container'>
         <div className="navbar-content">
             <div className="nav-logo">
-                <img src={logoImg} alt="Logo Image" />
+                <h4>LuminousId</h4>
+                {/* <img src={logoImg} alt="Logo Image" /> */}
             </div>
 
             <div className="nav-center">

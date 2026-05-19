@@ -30,7 +30,7 @@ function Pricing() {
                         </span>
                         {/* <span className='badge'>{menu.badge}</span> */}
                         <h3>{menu.title}</h3>
-                        <p className='p-price'>{menu.price} <span>/ Project</span></p>
+                        <p className='p-price'>{menu.price}</p>
                         <p className='p-desc'>
                             {menu.desc}
                         </p>

@@ -39,3 +39,56 @@
 * 3x revisions included
 
 * Free 2x minor updates after project completion ✨
+
+
+@media screen and (max-width: 992px){}
+@media screen and (max-width: 768px){
+
+} 
+@media screen and (max-width: 480px){}
+
+
+/* =======================
+BG KOTAK
+======================= */
+
+    background-image:
+linear-gradient(rgba(0,0,0,0.03) 1px, transparent 1px),
+linear-gradient(90deg, rgba(0,0,0,0.03) 1px, transparent 1px);
+
+background-size: 40px 40px;
+
+/* =======================
+bg dot 
+======================= */
+
+.hero-container {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+    overflow: hidden;
+
+    background-image:
+        radial-gradient(rgba(210, 122, 40, 0.26) 1px,
+            transparent 1px),
+        linear-gradient(to right bottom,
+            #fce1cc,
+            #fce5d2,
+            #fce8d7,
+            #fdecdd,
+            #fdefe3,
+            #fdefe3,
+            #fdefe3,
+            #fdefe3,
+            #fdecdd,
+            #fce8d7,
+            #fce5d2,
+            #fce1cc);
+
+    background-size: 22px 22px, cover;
+    }

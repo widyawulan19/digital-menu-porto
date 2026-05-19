@@ -35,8 +35,13 @@ NAVBAR RIGHT / LEFT
 ======================= */
 
 .navbar-content .nav-logo {
-    width: 100px;
-    height: 70px;
+    width: fit-content;
+    /* height: 70px; */
+    /* border: 1px solid red; */
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .nav-logo img {
@@ -44,6 +49,13 @@ NAVBAR RIGHT / LEFT
     height: 100%;
 }
 
+
+.nav-logo h4 {
+    color: var(--color-accent);
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
+}
 
 
 /* =======================
@@ -102,20 +114,53 @@ NAV BUTTON
 /* =======================
 HERO CONTAINER
 ======================= */
-.hero-container {
+/* .hero-container {
     width: 100%;
     height: 100vh;
 
-    /* background-color: var(--color-bg-hero); */
     background-image: linear-gradient(to right bottom, #fce1cc, #fce5d2, #fce8d7, #fdecdd, #fdefe3, #fdefe3, #fdefe3, #fdefe3, #fdecdd, #fce8d7, #fce5d2, #fce1cc);
+
+    background-image: radial-gradient(rgba(0, 0, 0, 0.05) 1px,
+            transparent 1px);
+
+    background-size: 20px 20px;
+
+    align-items: center;
+    justify-content: center;
+} */
+
+.hero-container {
+    width: 100%;
+    min-height: 100vh;
 
     display: flex;
     align-items: center;
     justify-content: center;
+
+    position: relative;
+    overflow: hidden;
+
+    background-image:
+        radial-gradient(rgba(210, 122, 40, 0.26) 1px,
+            transparent 1px),
+        linear-gradient(to right bottom,
+            #fce1cc,
+            #fce5d2,
+            #fce8d7,
+            #fdecdd,
+            #fdefe3,
+            #fdefe3,
+            #fdefe3,
+            #fdefe3,
+            #fdecdd,
+            #fce8d7,
+            #fce5d2,
+            #fce1cc);
+
+    background-size: 22px 22px, cover;
 }
 
 .hero-left {
-    /* border: 1px solid blue; */
     width: 100%;
 
     display: flex;
@@ -263,4 +308,233 @@ HERO RIGHT
 .hr-image img {
     width: 100%;
     height: 100%;
+}
+
+
+
+/* =======================
+TABLET
+======================= */
+@media screen and (max-width: 992px) {
+
+    .navbar-content {
+        width: 95%;
+    }
+
+    .nav-center {
+        gap: 14px;
+    }
+
+    .nav-center a {
+        font-size: 14px;
+    }
+
+    .nav-right button {
+        width: 130px;
+        font-size: 14px;
+        padding: 10px 16px;
+    }
+
+}
+
+/* =======================
+MOBILE
+======================= */
+@media screen and (max-width: 768px) {
+
+    .navbar-container {
+        padding: 14px 16px;
+        border-bottom-left-radius: 12px;
+        border-bottom-right-radius: 12px;
+    }
+
+    .navbar-content {
+        width: 100%;
+    }
+
+    /* hide center menu */
+    .nav-center {
+        display: none;
+    }
+
+    .nav-logo h4 {
+        font-size: 18px;
+    }
+
+    .nav-right button {
+        width: fit-content;
+        padding: 10px 18px;
+        font-size: 14px;
+    }
+
+
+    /* =======================
+    HERO SECTION
+    ======================= */
+    .hero-container {
+        padding: 40px 20px;
+        height: 100%;
+    }
+
+    .hero-left {
+        /* border: 1px solid blue; */
+    }
+
+    .hl-text h1 {
+        font-size: 35px;
+    }
+
+    .hl-text p {
+        font-size: 13px;
+        width: 100%;
+    }
+
+    .hl-btn .btn-primary,
+    .hl-btn .btn-secondary {
+        font-size: 13px;
+    }
+
+    /* =======================
+    HERO RIGHT
+    ======================= */
+    .hero-right {
+        height: 100%;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .hero-right .hr-image {
+        width: 100%;
+        height: 70%;
+    }
+
+}
+
+/* =======================
+SMALL MOBILE
+======================= */
+@media screen and (max-width: 480px) {
+
+    .navbar-container {
+        padding: 12px;
+    }
+
+    .nav-logo h4 {
+        font-size: 16px;
+    }
+
+    .nav-right button {
+        padding: 8px 14px;
+        font-size: 13px;
+        border-radius: 6px;
+    }
+
+    /* =======================
+    HERO 
+    ======================= */
+    .hero-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .hl-text {
+        width: 100%;
+    }
+
+    .hl-text h1 {
+        text-align: center;
+        font-size: 32px;
+    }
+
+    .hl-text p {
+        width: 100%;
+        text-align: justify;
+    }
+
+    .hero-right {
+        order: -1;
+        display: flex;
+        flex: 1;
+    }
+
+    .hl-btn,
+    .hl-footer {
+        justify-content: center;
+    }
+
+    .hl-btn {
+        gap: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .hl-btn .btn-primary,
+    .hl-btn .btn-secondary {
+        width: 100%;
+    }
+
+    .hl-btn {
+        width: 95%;
+        gap: 10px;
+    }
+}
+
+@media (max-width:350px) {
+    .hero-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .hl-text {
+        width: 100%;
+    }
+
+    .hl-text h1 {
+        text-align: center;
+        font-size: 32px;
+    }
+
+    .hl-text p {
+        width: 100%;
+        text-align: justify;
+    }
+
+    .hero-right {
+        order: -1;
+        display: flex;
+        flex: 1;
+    }
+
+    .hl-btn,
+    .hl-footer {
+        justify-content: center;
+    }
+
+    .hl-btn {
+        gap: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .hl-btn .btn-primary,
+    .hl-btn .btn-secondary {
+        width: 100%;
+        /* padding: 0px; */
+        font-size: 12px;
+    }
+
+    .hl-btn {
+        width: 95%;
+        gap: 10px;
+    }
 }

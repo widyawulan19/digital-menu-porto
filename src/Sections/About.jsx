@@ -16,7 +16,7 @@ const aboutData = [
   {
     "id": 2,
     "title": "No App Needed",
-    "desc": "Works directly in the mobile browser. Instant access without any downloads required.",
+    "desc": "Works directly in the mobile browser. Instant access without any downloads.",
     "icon": <IoFlashOutline/>
 
   },

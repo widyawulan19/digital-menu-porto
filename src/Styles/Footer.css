@@ -59,7 +59,7 @@ Footer center
     padding: 0px 20px;
     /* border: 1px solid green; */
     display: flex;
-    align-items: center;
+    /* align-items: center; */
     justify-content: center;
 }
 
@@ -106,15 +106,16 @@ Footer right
     margin-bottom: 20px;
 }
 
-.fl-right p {
+.fl-right .p {
     color: var(--color-text-secondary);
 
     font-size: 13px;
     width: 80%;
-    text-align: left;
+    /* text-align: center; */
     gap: 10px;
     display: flex;
     align-items: center;
+    /* border: 1px solid blue; */
 }
 
 
@@ -158,4 +159,121 @@ FOOTER BOTTOM
 
     font-size: 13px;
     color: var(--color-text-secondary);
+}
+
+/* =======================
+MEDIA QUERY
+======================= */
+@media screen and (max-width: 992px) {}
+
+@media screen and (max-width: 768px) {
+    .footer-header {
+        padding: 10px;
+    }
+
+    .fh-left {
+        width: 80%;
+    }
+
+    .fh-left img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .fh-left p,
+    .fl-right p,
+    .fl-card ul,
+    .fb-left p,
+    .footer-bottom .fb-right {
+        font-size: 10px;
+        width: 100%;
+    }
+
+    /* =======================
+    CENTER
+    ======================= */
+    .fl-center {
+        gap: 20px;
+        padding: 0px 10px;
+    }
+
+
+    /* =======================
+    RIGHT
+    ======================= */
+    .fl-right {
+        width: 40%;
+        /* border: 1px solid red; */
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .footer-container {
+        height: 100%;
+        padding: 20px;
+    }
+
+    .footer-header {
+        gap: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .fh-left {
+        width: 100%;
+        height: 100%;
+    }
+
+
+    .fl-center {
+        height: 100%;
+    }
+
+    .fl-right {
+        width: 100%;
+        height: 100%;
+    }
+
+    .fl-right h4 {
+        text-align: center !important;
+        width: 100%;
+        margin-bottom: 5px;
+    }
+
+    .fl-right .p {
+        width: 70%;
+        font-size: 12px;
+    }
+
+    /* =======================
+    FOOTER BTM
+    ======================= */
+    .footer-bottom {
+        width: 100%;
+        padding: 20px 5px;
+
+        gap: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .fb-left p {
+        gap: 5px;
+        font-size: 11px;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .footer-bottom .fb-left,
+    .footer-bottom .fb-right {
+        width: 100%;
+        font-size: 11px;
+
+        justify-content: center;
+    }
+
 }

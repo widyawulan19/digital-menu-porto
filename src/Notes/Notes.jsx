@@ -1,4 +1,4 @@
-<div className="workflow-container">
+{/* <div className="workflow-container">
     {workflowData.map((item, index) => (
         <div className="workflow-item" key={item.id}>
 
@@ -12,5 +12,9 @@
 
         </div>
     ))}
-</div>
+</div> */}
 
+
+<a href={menu.link} target="_blank" rel="noopener noreferrer">
+    <button>View Project</button>
+</a>

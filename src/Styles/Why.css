@@ -145,3 +145,121 @@ WHY MAIN CONTENT
     font-size: 12px;
     font-weight: 450;
 }
+
+
+/* =======================
+MEDIA QUERY
+======================= */
+@media screen and (max-width: 992px) {}
+
+@media screen and (max-width: 768px) {
+
+    .why-container {
+        height: 100%;
+        padding: 50px 20px;
+    }
+
+    .why-header {
+        width: 85%;
+    }
+
+    .why-header .why-text {
+        width: 65%;
+    }
+
+    .why-text p {
+        font-size: 12px;
+    }
+
+    /* button  */
+    .why-btn button {
+        padding: 10px;
+    }
+
+
+    .btn-text p {
+        width: 100%;
+        font-size: 12px;
+    }
+
+    /* content  */
+    .why-content {
+        width: 90%;
+        gap: 10px;
+    }
+
+    .why-card {
+        height: 100%;
+        padding: 15px 10px;
+    }
+
+    .why-desc {
+        gap: 5px;
+    }
+
+    .why-desc span {
+        font-size: 12px;
+    }
+
+    .why-desc p {
+        font-size: 10px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .why-header {
+        width: 100%;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        gap: 20px;
+    }
+
+    .why-header .why-text,
+    .why-btn {
+        width: 100%;
+    }
+
+    .why-text h1 {
+        font-size: 26px;
+    }
+
+    .why-text h1 {
+        text-align: center;
+    }
+
+    .why-text p {
+        text-align: justify;
+    }
+
+    .why-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+
+    /* =======================
+    CONTENT
+    ======================= */
+    .why-content {
+        /* gap: 40px; */
+        /* border: 1px solid red; */
+        padding: 0;
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .why-card {
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+}

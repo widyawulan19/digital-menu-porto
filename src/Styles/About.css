@@ -87,3 +87,100 @@ ABOUT CARD
     font-weight: 500;
     font-size: 12px;
 }
+
+/* =======================
+MEDIA QUERY
+======================= */
+
+@media screen and (max-width: 992px) {}
+
+@media screen and (max-width: 768px) {
+
+    .about-container {
+        height: 100%;
+        padding: 70px 40px;
+    }
+
+    .about-title h2 {
+        font-size: 30px;
+    }
+
+    .about-desc p {
+        font-size: 12px;
+    }
+
+    .about-card {
+        /* border: 1px solid red; */
+        width: 85%;
+        gap: 30px;
+
+        grid-template-columns: repeat(2, 230px);
+        align-items: center;
+        justify-content: center;
+    }
+
+    .about-box {
+        padding: 20px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .about-container {
+        /* border: 1px solid blue; */
+        padding: 70px 20px;
+    }
+
+    .about-title h2 {
+        width: 100%;
+        font-size: 28px;
+    }
+
+    .about-desc {
+        border-bottom: 1px solid #eee;
+        padding-bottom: 10px;
+    }
+
+    .about-desc p {
+        width: 100%;
+        font-weight: 400;
+        /* border: 1px solid red; */
+    }
+
+    .about-card {
+        margin-top: 10px;
+        gap: 10px;
+        width: 100%;
+        /* 
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center; */
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        align-items: center;
+        justify-content: center;
+    }
+
+    .about-box {
+        /* padding: 10px; */
+        border: none;
+        box-shadow: none;
+
+        width: 100%;
+        padding: 15px 0px;
+        /* border: 1px solid red; */
+    }
+
+    .about-icon {
+        font-size: 30px !important;
+    }
+
+    .about-box p {
+        font-size: 11px;
+        font-weight: normal;
+        width: 100%;
+    }
+}
+
+@media (max-width:350px) {}

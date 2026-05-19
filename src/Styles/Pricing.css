@@ -9,8 +9,15 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
+    /* justify-content: center; */
     background-color: #fefbf9;
+
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+
+    background-size: 40px 40px;
 }
 
 /* =======================
@@ -53,7 +60,7 @@ PRICE MAIN CONTENT
 ======================= */
 .pricing-content {
     width: 70%;
-    /* border: 1px solid red; */
+    /* border: 1px solid blue; */
 
     display: flex;
     align-items: center;
@@ -248,4 +255,108 @@ DETAIL PRICING (INCLUDED)
     background-color: var(--color-accent);
     color: var(--color-bg);
     box-shadow: var(--accent-shadow);
+}
+
+/* =======================
+MEDIA QUERY
+======================= */
+
+@media screen and (max-width: 992px) {}
+
+
+@media screen and (max-width: 768px) {
+    .pricing-container {
+        /* border: 1px solid blue; */
+        padding: 20px 0px;
+        height: 160vh;
+        gap: 50px;
+
+        justify-content: baseline;
+    }
+
+    .pc-header .active-badge {
+        font-size: 10px;
+    }
+
+    .pricing-header {
+        margin-bottom: 20px;
+    }
+
+    .pricing-header p {
+        width: 90%;
+    }
+
+    .pricing-content {
+        /* border: 1px solid red; */
+        width: 90%;
+        gap: 10px;
+        padding: 20px 0px;
+    }
+
+    .pricing-card {
+        height: 100%;
+        width: 230px !important;
+        /* border: 1px solid red; */
+    }
+
+    .pc-header h3,
+    .pc-header .p-price,
+    .pc-header .p-desc {
+        width: 100%;
+        text-align: left;
+    }
+
+
+    .pc-detail ul {
+        width: 95%;
+    }
+
+    .pc-detail li,
+    .p-price span,
+    .pc-header .p-desc {
+        font-size: 11px;
+    }
+
+    .pc-button .button,
+    .pc-button .active-btn {
+        font-size: 11px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .pricing-container {
+        height: 100% !important;
+        padding: 20px 0 !important;
+        gap: 10px;
+        /* border: 1px solid red; */
+    }
+
+    .pricing-header {
+        margin-bottom: 10px;
+    }
+
+    .pricing-header h1 {
+        font-size: 30px;
+    }
+
+    .pricing-header p {
+        width: 90%;
+        font-size: 12px;
+        font-weight: normal;
+        text-align: justify;
+    }
+
+    .pricing-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: none;
+        padding: 20px;
+    }
+
+    .pricing-card,
+    .active-card {
+        margin: 40px 0px;
+        transform: scale(1.13);
+    }
 }

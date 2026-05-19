@@ -52,7 +52,6 @@ function How() {
                             <span>{data.title}</span>
                             <p>{data.desc}</p>
                         </div>
-
                     </div>
                 ))}
             </div>
