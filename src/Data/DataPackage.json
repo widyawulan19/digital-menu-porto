@@ -3,7 +3,7 @@
         "id": 1,
         "title": "Basic Package",
         "desc": "Perfect for small cafes wanting to digitize their existing menu quickly",
-        "price": "Rp. 245.000",
+        "price": "Rp. 299.000",
         "badge": null,
         "items": [
             {
@@ -48,7 +48,7 @@
         "id": 2,
         "title": "Standard Package",
         "desc": "The most popular choice for growing businesses needing a full digital presence",
-        "price": "Rp. 499.000",
+        "price": "Rp. 599.000",
         "badge": "Most Popular",
         "items": [
             {
@@ -97,7 +97,7 @@
         "id": 3,
         "title": "Premium Package",
         "desc": "White-glove service for high-end restaurants and culinary brands",
-        "price": "Rp. 1.299.000",
+        "price": "Rp. 1.499.000",
         "badge": null,
         "items": [
             {
